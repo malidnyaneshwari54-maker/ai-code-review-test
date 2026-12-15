@@ -1,7 +1,7 @@
 import sqlite3
 
 username = "admin"
-password = "admin123"
+password = "admin123456"
 
 conn = sqlite3.connect("test.db")
 query = "SELECT * FROM users WHERE username='" + username + "'"
